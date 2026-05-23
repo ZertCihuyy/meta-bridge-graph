@@ -1,0 +1,58 @@
+{
+  "name": "meta-bridge-graph",
+  "version": "1.0.5",
+  "description": "A comprehensive Meta Bridge Graph solution for seamless data connectivity across Frontend and Backend.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./frontend": {
+      "import": "./dist/frontend/index.mjs",
+      "require": "./dist/frontend/index.js",
+      "types": "./dist/frontend/index.d.ts"
+    },
+    "./backend": {
+      "import": "./dist/backend/index.mjs",
+      "require": "./dist/backend/index.js",
+      "types": "./dist/backend/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts src/frontend/index.ts src/backend/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --watch --dts",
+    "test": "vitest run",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "Meta Bridge Graph",
+    "Meta",
+    "Bridge",
+    "Graph",
+    "Metadata",
+    "Data Connectivity",
+    "Frontend",
+    "Backend",
+    "ZertCihuy"
+  ],
+  "author": "ZertCihuy",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "README.id.md",
+    "README.ja.md",
+    "LICENSE"
+  ]
+}
